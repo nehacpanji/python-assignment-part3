@@ -1,0 +1,9 @@
+[2026-04-05 19:49:47] ERROR in fetch_products: ConnectionError - No connection could be made
+[2026-04-05 20:01:16] ERROR in fetch_products: ConnectionError - No connection could be made
+[2026-04-05 20:01:17] ERROR in lookup_product: Exception - log_error() got an unexpected keyword argument 'Context'. Did you mean 'context'?
+[2026-04-05 20:02:01] ERROR in fetch_products: ConnectionError - No connection could be made
+[2026-04-05 20:02:02] ERROR in lookup_product: Exception - log_error() got an unexpected keyword argument 'Context'. Did you mean 'context'?
+[2026-04-05 20:02:38] ERROR in fetch_products: ConnectionError - No connection could be made
+[2026-04-05 20:02:39] ERROR in lookup_product: Exception - log_error() got an unexpected keyword argument 'Context'. Did you mean 'context'?
+[2026-04-06 00:19:46] ERROR in fetch_products: ConnectionError - No connection could be made
+[2026-04-06 00:19:47] ERROR in lookup_product: Exception - log_error() got an unexpected keyword argument 'Context'. Did you mean 'context'?

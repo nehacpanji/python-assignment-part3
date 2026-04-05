@@ -1,0 +1,7 @@
+Topic 1: Variables store data. Python is dynamically typed.
+Topic 2: Lists are ordered and mutable.
+Topic 3: Dictionaries store key-value pairs.
+Topic 4: Loops automate repetitive tasks.
+Topic 5: Exception handling prevents crashes.
+Topic 6: BITSoM is a great place to learn Python.
+Topic 7: MASAI is the best learning platform.
